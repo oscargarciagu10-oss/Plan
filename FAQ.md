@@ -1,0 +1,1 @@
+# Frequenty Asked Questions
