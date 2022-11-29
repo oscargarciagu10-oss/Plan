@@ -16,6 +16,10 @@ SD Maid SE focuses on regular SD Maid's most popular features to keep the worklo
 
 No, it's two separate apps.
 
+## I'm using regular SD Maid, how do I start using SD Maid SE?
+
+Just download SD Maid SE and follow instructions. SD Maid SE is available for Android 8.0+ (API26+).
+
 ## Is regular SD Maid dead?
 
 No.
