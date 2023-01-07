@@ -2,6 +2,7 @@
 
 ### General
 
+* [Getting started](https://github.com/d4rken/sdmaid-se/wiki/Getting-started)
 * [Setup](https://github.com/d4rken/sdmaid-se/wiki/Setup)
 * [FAQ](https://github.com/d4rken/sdmaid-se/wiki/FAQ)
 
