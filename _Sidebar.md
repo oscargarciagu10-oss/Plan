@@ -1,4 +1,5 @@
 ## SD Maid SE
+
 ### General
 
 * [Setup](https://github.com/d4rken/sdmaid-se/wiki/Setup)
