@@ -12,3 +12,7 @@
 * [SystemCleaner](https://github.com/d4rken/sdmaid-se/wiki/SystemCleaner)
 * [AppCleaner](https://github.com/d4rken/sdmaid-se/wiki/AppCleaner)
 
+### Other
+
+* [Exclusions](https://github.com/d4rken/sdmaid-se/wiki/Exclusions)
+
