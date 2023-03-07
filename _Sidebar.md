@@ -15,4 +15,5 @@
 ### Other
 
 * [Exclusions](https://github.com/d4rken/sdmaid-se/wiki/Exclusions)
+* [Scheduler](https://github.com/d4rken/sdmaid-se/wiki/Scheduler)
 
