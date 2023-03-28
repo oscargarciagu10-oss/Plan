@@ -2,7 +2,13 @@
 
 ## Can I migrate from SD Maid to SD Maid SE?
 
-No, it's two separate apps.
+It's two separate apps. Some migration options, e.g. exclusions and custom filters, will be added later on.
+
+## Pro status in SD Maid 1 and SD Maid 2/SE
+
+SD Maid 2/SE is separate app and pro upgrades from SD Maid 1 are not transferable.
+While I would like to do that, app economics don't allow for it.
+12 years of SD Maid 1 updates for a single one-time purchase was a pretty good deal though, wasn't it? 🙂 
 
 ## I'm using regular SD Maid, how do I start using SD Maid SE?
 
