@@ -4,7 +4,7 @@
 
 It's two separate apps. Some migration options, e.g. exclusions and custom filters, will be added later on.
 
-## Pro status in SD Maid 1 and SD Maid 2/SE
+## Transfer pro status from SD Maid 1
 
 SD Maid 2/SE is separate app and pro upgrades from SD Maid 1 are not transferable.
 While I would like to do that, app economics don't allow for it.
