@@ -5,6 +5,7 @@
 * [Tutorial](https://github.com/d4rken/sdmaid-se/wiki/Tutorial)
 * [Setup](https://github.com/d4rken/sdmaid-se/wiki/Setup)
 * [FAQ](https://github.com/d4rken/sdmaid-se/wiki/FAQ)
+* [Bugs 🕷️](https://github.com/d4rken/sdmaid-se/wiki/Bugs)
 
 ### Tools
 
