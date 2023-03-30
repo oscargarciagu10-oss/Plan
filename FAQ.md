@@ -14,15 +14,13 @@ While I would like to do that, app economics don't allow for it.
 
 Just download SD Maid SE and follow instructions. SD Maid SE is available for Android 8.0+ (API26+).
 
-## Is regular SD Maid dead?
+## What is the difference between SD Maid 1/Legacy and SD Maid 2/SE?
 
-No.
-It will still receive bug fixes and security patches, but no new features.
-Regular SD Maid and SD Maid SE will have similar performance at the beginning, and as time passes and new Android versions are released, SD Maid SE will overtake regular SD Maid with better performance and compatibility.
-
-## What does the SE in SD Maid SE stand for?
-
-What does the `SD` in `SD Maid` stand for? 🤷
+* SD Maid 2/SE performs better, more thorough results, especially on newer Android versions.
+* A new UI with themes.
+* Easier to use for people that are not "power-users", better setup and error handling.
+* SD Maid 2/SE will receive updates, get new features and keep up with app and Android changes.
+* SD Maid 1/Legacy will go into maintenance mode and be limited to security updates.
 
 ## Why are you creating SD Maid SE?
 
@@ -36,3 +34,12 @@ Making any significant changes to [regular SD Maid](https://play.google.com/stor
 
 SD Maid SE focuses on regular SD Maid's most popular features to keep the workload maintainable and the fun in development. I think apps should do only a few things, and those things well. Regular SD Maid suffered a bit under feature creep where I tried to please too many users. Features like the Explorer were never great in comparison to other stand-alone explorer apps. There is no need for SD Maid to compete on that front.
 
+## Is regular SD Maid dead?
+
+No.
+It will still receive bug fixes and security patches, but no new features.
+Regular SD Maid and SD Maid SE will have similar performance at the beginning, and as time passes and new Android versions are released, SD Maid SE will overtake regular SD Maid with better performance and compatibility.
+
+## What does the SE in SD Maid SE stand for?
+
+What does the `SD` in `SD Maid` stand for? 🤷
