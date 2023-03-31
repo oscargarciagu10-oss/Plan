@@ -43,11 +43,11 @@ To start recording a debug log:
 
 In pictures:
 
-<img src="https://user-images.githubusercontent.com/1439229/228806138-b9c7e812-be2d-44b0-9a73-c5547c4dbf34.png" width="100px">
-<img src="https://user-images.githubusercontent.com/1439229/228806135-92246f21-5355-4795-8a05-ddff226306d6.png" width="100px">
-<img src="https://user-images.githubusercontent.com/1439229/228806134-710b51f1-c138-4691-9bab-3631119a4dbe.png" width="100px">
-<img src="https://user-images.githubusercontent.com/1439229/228806131-0dd25849-bbc7-4547-94c7-00095810fbd4.png" width="100px">
-<img src="https://user-images.githubusercontent.com/1439229/228806129-dacf06f0-66f4-4c6c-9d64-982be6fa1bcb.png" width="100px">
-<img src="https://user-images.githubusercontent.com/1439229/228806127-b826dd0d-92c8-4131-bb0d-8d768add8553.png" width="100px">
-<img src="https://user-images.githubusercontent.com/1439229/228806124-096172b9-bea7-4080-9638-c59fe6cd6aa0.png" width="100px">
-<img src="https://user-images.githubusercontent.com/1439229/228806116-6821a0b2-0b9b-4cca-a644-9999d98ee9e1.png" width="100px">
+[[[ https://user-images.githubusercontent.com/1439229/228806138-b9c7e812-be2d-44b0-9a73-c5547c4dbf34.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806138-b9c7e812-be2d-44b0-9a73-c5547c4dbf34.png)
+[[[ https://user-images.githubusercontent.com/1439229/228806135-92246f21-5355-4795-8a05-ddff226306d6.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806135-92246f21-5355-4795-8a05-ddff226306d6.png)
+[[[ https://user-images.githubusercontent.com/1439229/228806134-710b51f1-c138-4691-9bab-3631119a4dbe.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806134-710b51f1-c138-4691-9bab-3631119a4dbe.png)
+[[[ https://user-images.githubusercontent.com/1439229/228806131-0dd25849-bbc7-4547-94c7-00095810fbd4.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806131-0dd25849-bbc7-4547-94c7-00095810fbd4.png)
+[[[ https://user-images.githubusercontent.com/1439229/228806129-dacf06f0-66f4-4c6c-9d64-982be6fa1bcb.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806129-dacf06f0-66f4-4c6c-9d64-982be6fa1bcb.png)
+[[[ https://user-images.githubusercontent.com/1439229/228806127-b826dd0d-92c8-4131-bb0d-8d768add8553.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806127-b826dd0d-92c8-4131-bb0d-8d768add8553.png)
+[[[ https://user-images.githubusercontent.com/1439229/228806124-096172b9-bea7-4080-9638-c59fe6cd6aa0.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806124-096172b9-bea7-4080-9638-c59fe6cd6aa0.png)
+[[[ https://user-images.githubusercontent.com/1439229/228806116-6821a0b2-0b9b-4cca-a644-9999d98ee9e1.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806116-6821a0b2-0b9b-4cca-a644-9999d98ee9e1.png)
