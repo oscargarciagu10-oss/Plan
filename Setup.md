@@ -25,7 +25,7 @@ Repeat this process until all paths are green.
 ### Troubleshooting
 For when things don't go as planned.
 
-#### ActivityNotFoundException
+#### OPEN_DOCUMENT_TREE ActivityNotFoundException
 
 Granting access requires a system app (`com.android.documentsui` or `com.google.android.documentsui`). This app is built into Android and available on all devices since Android 5.0. If you get this error, then either someone deleted or disabled this app. In most cases it was some overzealous "de-bloating" tool that disabled it. You can re-enable it via ADB:
 
