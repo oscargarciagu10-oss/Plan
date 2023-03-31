@@ -48,5 +48,20 @@ adb shell pm enable com.android.externalstorage
 ## Accessibility service
 // TODO
 
+### Troubleshooting
+
+#### AppOps Restrictions
+
+Android 13+ may apply additional restrictions to apps that have been side-loaded. So if SD Maid is not installed from a known (to Google) source like Google Play or other app stores, then you from may not be able to directly grant some permissions to SD Maid, e.g. start an accessibility service.
+
+To lift these restrictions open SD Maids app settings screen in the system. Open the menu in the top right corner and select `Allow restricted settings`, afterwards you can go back to the list of accessibility services and enable SD Maid's service.
+
+Some additional background info [can be found here](https://blog.esper.io/android-13-sideloading-restriction-harder-malware-abuse-accessibility-apis/).
+
+[[[ https://user-images.githubusercontent.com/1439229/229199474-60b829e0-2d03-4e7d-b553-1f704825825f.png | width=100px]]](https://user-images.githubusercontent.com/1439229/229199474-60b829e0-2d03-4e7d-b553-1f704825825f.png)
+[[[ https://user-images.githubusercontent.com/1439229/229199476-9f3845cc-4bee-4107-b830-21f39b7d53ec.png | width=100px]]](https://user-images.githubusercontent.com/1439229/229199476-9f3845cc-4bee-4107-b830-21f39b7d53ec.png)
+[[[ https://user-images.githubusercontent.com/1439229/229199471-c1db1aa0-d7bf-4185-bdbd-a17e99f18fcf.png | width=100px]]](https://user-images.githubusercontent.com/1439229/229199471-c1db1aa0-d7bf-4185-bdbd-a17e99f18fcf.png)
+[[[ https://user-images.githubusercontent.com/1439229/229199469-1b32ad60-4902-457c-a7c3-34faabe9a5bd.png | width=100px]]](https://user-images.githubusercontent.com/1439229/229199469-1b32ad60-4902-457c-a7c3-34faabe9a5bd.png)
+
 ## Root access
 // TODO
