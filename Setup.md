@@ -56,6 +56,15 @@ Android 13+ may apply additional restrictions to apps that have been side-loaded
 
 To lift these restrictions open SD Maids app settings screen in the system. Open the menu in the top right corner and select `Allow restricted settings`, afterwards you can go back to the list of accessibility services and enable SD Maid's service.
 
+**Note:**
+To improve usability (this is sarcasm), Google decided that this setting will only be visible if:
+
+* You at least saw the "Restricted setting" once after clicking SD Maids accessibility service entry
+* You have opened the system settings and navigated to SD Maid's settings page by hand, and not through another app or shortcuts.
+
+😮‍💨
+
+
 Some additional background info [can be found here](https://blog.esper.io/android-13-sideloading-restriction-harder-malware-abuse-accessibility-apis/).
 
 [[[ https://user-images.githubusercontent.com/1439229/229199474-60b829e0-2d03-4e7d-b553-1f704825825f.png | width=100px]]](https://user-images.githubusercontent.com/1439229/229199474-60b829e0-2d03-4e7d-b553-1f704825825f.png)
