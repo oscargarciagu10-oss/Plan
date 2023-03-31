@@ -48,9 +48,9 @@ adb shell pm enable com.android.externalstorage
 ## Accessibility Service (ACS)
 // TODO
 
-### ACS - Troubleshooting
+### ACS: Troubleshooting
 
-#### ACS - AppOps Restrictions
+#### ACS: AppOps Restrictions
 
 Android 13+ may apply additional restrictions to apps that have been side-loaded. So if SD Maid is not installed from a known (to Google) source like Google Play or other app stores, then you from may not be able to directly grant some permissions to SD Maid, e.g. start an accessibility service.
 
