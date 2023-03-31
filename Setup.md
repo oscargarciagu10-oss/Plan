@@ -27,10 +27,12 @@ For when things don't go as planned.
 
 #### ActivityNotFoundException
 
-Granting access requires a system app (`com.android.documentsui`). This app is built into Android and available on all devices since Android 5.0. If you get this error, then either someone deleted or disabled this app. In most cases it was some overzealous "de-bloating" tool that disabled it. You can re-enable it via ADB:
+Granting access requires a system app (`com.android.documentsui` or `com.google.android.documentsui`). This app is built into Android and available on all devices since Android 5.0. If you get this error, then either someone deleted or disabled this app. In most cases it was some overzealous "de-bloating" tool that disabled it. You can re-enable it via ADB:
 
 ```
 adb shell pm enable com.android.documentsui
+or
+adb shell pm enable com.google.android.documentsui
 ```
 
 #### Empty window
