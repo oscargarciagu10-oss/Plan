@@ -32,13 +32,12 @@ Making any significant changes to [regular SD Maid](https://play.google.com/stor
 
 ## Why can't I transfer SD Maid 1 Pro to SD Maid 2/SE
 
-It's unreasonable. SD Maid 2 is it's own app.
-
-SD Maid 1 had 10+ years of updates, that was a pretty good deal. Expecting 10+ years of app updates for the price of a coffee, and then dishing out 1 star ratings because you can't have the next app for free, is INSANE.
-
+SD Maid 1 had 10+ years of updates, that was a pretty good deal.
 I think it's fair to have a new pro upgrade for a new app.
-You have to draw the line somewhere, otherwise it won't be feasible to continue development.
+I have to draw the line somewhere, otherwise it won't be feasible to continue development.
 No one is forced to switch. If you bought SD Maid 1 Pro, you still have SD Maid 1 Pro and can use it. 
+
+There are also some technical hurdles. It's not possible to see what other purchases the user has on their account.
 
 ## Why are some features missing in SD Maid SE?
 
