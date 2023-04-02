@@ -41,6 +41,10 @@ To start recording a debug log:
 * Press the `Done` button in the notification. If the `Done` action is not visible, expand the notification.
 * After a short moment you will get a popup that allows you to share the compressed log file.
 
+The debug log will be recorded until you stop it, the recording will continue, even if you force-stop and restart SD Maid.
+
+If you are troubleshooting issues related to core functionality, e.g. root detection or detected storage areas, it is useful to force-stop and restart SD Maid while recording as some data is only initialized once per app session.
+
 In pictures:
 
 [[[ https://user-images.githubusercontent.com/1439229/228806138-b9c7e812-be2d-44b0-9a73-c5547c4dbf34.png | width=100px]]](https://user-images.githubusercontent.com/1439229/228806138-b9c7e812-be2d-44b0-9a73-c5547c4dbf34.png)
