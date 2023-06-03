@@ -50,6 +50,14 @@ adb shell pm enable com.android.externalstorage
 
 ### ACS: Troubleshooting
 
+#### ACS: Enable via ADB
+
+If your device doesn't have a way to enable accessibility services via scree (e.g. a TV device), it's possible to enable the service using ADB by running:
+
+```bash
+adb shell settings put secure enabled_accessibility_services eu.darken.sdmse/.automation.core.AutomationService
+```
+
 #### ACS: AppOps Restrictions
 
 Android 13+ may apply additional restrictions to apps that have been side-loaded. So if SD Maid is not installed from a known (to Google) source like Google Play or other app stores, then you from may not be able to directly grant some permissions to SD Maid, e.g. start an accessibility service.
