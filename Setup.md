@@ -45,8 +45,8 @@ adb shell pm enable com.android.externalstorage
 ## Notifications
 // TODO
 
-## Accessibility Service (ACS)
-// TODO
+## Accessibility Service
+The accessibility service allows SD Maid to interact with your device like a human, i.e. viewing the screen and pressing buttons. SD Maid can use it to automate tedious actions like pressing "Clear cache" on hundreds of apps.
 
 ### ACS: Troubleshooting
 
