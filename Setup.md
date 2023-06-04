@@ -46,16 +46,52 @@ adb shell pm enable com.android.externalstorage
 // TODO
 
 ## Accessibility Service
-The accessibility service allows SD Maid to interact with your device like a human, i.e. viewing the screen and pressing buttons. SD Maid can use it to automate tedious actions like pressing "Clear cache" on hundreds of apps.
+The accessibility service allows SD Maid to interact with your device like a human, i.e. viewing the screen and pressing buttons. SD Maid can use it to automate tedious actions like pressing "Clear cache" on hundreds of apps. The accessibility service is a service that the app itself can not launch, it must be launched by the system, because this type of service grants an app additional access to your device.
 
 ### ACS: Troubleshooting
 
+The service may stop running and require you to enable it again in various circumstances:
+* You update the app.
+* The app crashes. If this happens you should report this as a bug. If this happens too often you may not be able to restart it by turning it off/on again until the device is rebooted.
+* The system kills the app due to overly aggressive "battery optimizations" (also see https://dontkillmyapp.com/)
+
+#### ACS: Service is disabled
+
+Some ROMs (e.g. MIUI) are notorious for aggressively stopping everything that is not whitelisted by the device manufacturer.
+If you are constantly asked to re-enable the accessibility service then the system may be disabling it every time SD Maid is not in active use.
+
+Try to disable battery optimisations and on MIUI ROMs there is an extra setting called "Autostart" enable that for SD Maid.
+
+You can also consider granting additional permission that [allow SD Maid to restart the service automatically](#acs-automatic-service-restart).
+
 #### ACS: Enable via ADB
 
-If your device doesn't have a way to enable accessibility services via scree (e.g. a TV device), it's possible to enable the service using ADB by running:
+If your device doesn't have a way to enable accessibility services via screen (e.g. a TV device), it's possible to enable the service using ADB by running:
 
 ```bash
 adb shell settings put secure enabled_accessibility_services eu.darken.sdmse/.automation.core.AutomationService
+```
+
+#### ACS: Automatic service restart
+
+_Note: This is an advanced technique and targeted towards power users._
+
+You can grant an additional permission that allows SD Maid to restart the service on its own.
+The permission is called `WRITE_SECURE_SETTINGS` and can only be granted [via ADB](https://www.google.com/search?q=android+adb).
+If you have this set up, run this command to grant the permission:
+
+```bash
+adb shell pm grant eu.darken.sdmse android.permission.WRITE_SECURE_SETTINGS
+```
+
+With this permission granted, SD Maid can use the command [described here](#acs-enable-via-adb) to enable the service when necessary.
+SD Maid will only use this if you have enabled the accessibility service at least once manually.
+If you go into setup again and tell SD Maid to not use the accessibility service, then this automatic restart technique will not be used until you manually enable the accessibility service again.
+
+To remove this permission from SD Maid again, use this command:
+
+```bash
+adb shell pm revoke eu.darken.sdmse android.permission.WRITE_SECURE_SETTINGS
 ```
 
 #### ACS: AppOps Restrictions
