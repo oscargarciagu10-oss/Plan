@@ -118,3 +118,6 @@ Some additional background info [can be found here](https://blog.esper.io/androi
 
 ## Root access
 // TODO
+
+## Shizuku
+// TODO
