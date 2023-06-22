@@ -120,4 +120,24 @@ Some additional background info [can be found here](https://blog.esper.io/androi
 // TODO
 
 ## Shizuku
-// TODO
+
+Shizuku is a special app that you can install and set up that can be used to grant elevated access/permissions to apps. It is a modification you can make to your phone that other apps can take advantage of.
+
+It's similar to root, but not the same. The permissions are slightly less powerful, but the modification is not permanent and doesn't require you to unlock your bootloader.
+
+The user manual to set up [Shizuku can be found here](https://shizuku.rikka.app/guide/setup/).
+
+After you have set up Shizuku:
+
+* Set up Shizuku on your phone
+* SD Maid's setup will have a new `Shizuku` related set up card
+* Give consent for SD Maid to use Shizuku. This is internal to SD Maid, you can use it to enable/disable SD Maid's use of Shizuku
+* After giving consent, a `Grant access` button becomes visible.
+* Press `Grant access` and confirm it in the permission pop-up from Shizuku.
+
+
+[[[ https://github-production-user-asset-6210df.s3.amazonaws.com/1439229/247938743-980804ac-8893-4a61-97c5-43991604583b.png | width=100px]]](https://github-production-user-asset-6210df.s3.amazonaws.com/1439229/247938743-980804ac-8893-4a61-97c5-43991604583b.png)
+
+### Shizuku: Troubleshooting
+
+You can check SD Maid's Shizuku status by going to `Settings > Setup` and viewing the Shizuku setup card. It should say `Shizuku link is ready`. If it says `Waiting for link with Shizuku` check that the Shizuku app itself is working, it might need to be set up again.
