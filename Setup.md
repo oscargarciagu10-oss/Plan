@@ -6,10 +6,15 @@ SD Maid adapts to what access is available. While all permissions are optional, 
 SD Maid will automatically try to complete some of the setup steps if [root](#root-access) or [Shizuku](#shizuku) is available.
 
 ## Manage Storage
-// TODO
+
+The "manage storage" permission is a broadly scoped storage access permission.
+
+* On Android 12 and earlier it grants access to all public storage.
+* On Android 13+ it still grants access to all public storage, but not to sub-directories under `Android/data`.
 
 ## Usage statistics
-// TODO
+
+Usage statistics permissions give SD Maid access to data, cache sizes and if an app is running or when it was last used.
 
 ## Storage Access Framework
 SD Maid uses the [Android Storage Access framework (SAF)](http://developer.android.com/guide/topics/providers/document-provider.html) to gain access to additional storage areas. SD Maid will ask you to grant access to specific paths that are not accessible by just having the "Manage storage" permission (Just Android Things™️).
@@ -47,7 +52,8 @@ adb shell pm enable com.android.externalstorage
 ```
 
 ## Notifications
-// TODO
+
+Without this permission SD Maid won't be able to post notifications. On some ROMs this may negatively affect reliability when executing in the background.
 
 ## Accessibility Service
 The accessibility service allows SD Maid to interact with your device like a human, i.e. viewing the screen and pressing buttons. SD Maid can use it to automate tedious actions like pressing "Clear cache" on hundreds of apps. The accessibility service is a service that the app itself can not launch, it must be launched by the system, because this type of service grants an app additional access to your device.
@@ -121,7 +127,8 @@ Some additional background info [can be found here](https://blog.esper.io/androi
 [[[ https://user-images.githubusercontent.com/1439229/229199469-1b32ad60-4902-457c-a7c3-34faabe9a5bd.png | width=100px]]](https://user-images.githubusercontent.com/1439229/229199469-1b32ad60-4902-457c-a7c3-34faabe9a5bd.png)
 
 ## Root access
-// TODO
+
+With root access, SD Maid has full access to your device and can perform the most thorough scan possible. Usually this means that you unlocked your bootloader and set up Magisk.
 
 ## Shizuku
 
