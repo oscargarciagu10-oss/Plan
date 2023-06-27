@@ -3,6 +3,8 @@ Information about different SD Maid SE setup steps.
 
 SD Maid adapts to what access is available. While all permissions are optional, if you don't grant any permissions, most features will not work. SD Maid will perform best when all setup items are completed.
 
+SD Maid will automatically try to complete some of the setup steps if [root](#root-access) or [Shizuku](#shizuku) is available.
+
 ## Manage Storage
 // TODO
 
