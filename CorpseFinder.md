@@ -1,6 +1,6 @@
-# CorpseFinder
+# Corpse Finder
 
-The `CorpseFinder` tool finds files belonging to apps that are no longer installed.
+The `Corpse Finder` tool finds files belonging to apps that are no longer installed.
 
 
 ## Risklevel
