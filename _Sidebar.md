@@ -12,6 +12,8 @@
 * [CorpseFinder](https://github.com/d4rken/sdmaid-se/wiki/CorpseFinder)
 * [SystemCleaner](https://github.com/d4rken/sdmaid-se/wiki/SystemCleaner)
 * [AppCleaner](https://github.com/d4rken/sdmaid-se/wiki/AppCleaner)
+* [StorageAnalyzer)[https://github.com/d4rken-org/sdmaid-se/wiki/StorageAnalyzer]
+* [AppControl)[https://github.com/d4rken-org/sdmaid-se/wiki/AppControl]
 
 ### Other
 
