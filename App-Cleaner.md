@@ -1,4 +1,4 @@
-# AppCleaner
+# App Cleaner
 
 ## Filter
 
