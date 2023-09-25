@@ -140,12 +140,10 @@ The user manual to set up [Shizuku can be found here](https://shizuku.rikka.app/
 
 After you have set up Shizuku:
 
-* Set up Shizuku on your phone
-* SD Maid's setup will have a new `Shizuku` related set up card
 * Give consent for SD Maid to use Shizuku. This is internal to SD Maid, you can use it to enable/disable SD Maid's use of Shizuku
-* After giving consent, a `Grant access` button becomes visible.
-* Press `Grant access` and confirm it in the permission pop-up from Shizuku.
-
+* After giving consent, a `Grant access` dialog from Shizuku should show
+* Confirm the dialog
+* SD Maid should display a new status indicator that show whether SD Maid can connect to the Shizuku service
 
 [[[ https://github-production-user-asset-6210df.s3.amazonaws.com/1439229/247938743-980804ac-8893-4a61-97c5-43991604583b.png | width=100px]]](https://github-production-user-asset-6210df.s3.amazonaws.com/1439229/247938743-980804ac-8893-4a61-97c5-43991604583b.png)
 
