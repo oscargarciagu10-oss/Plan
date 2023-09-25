@@ -145,8 +145,6 @@ After you have set up Shizuku:
 * Confirm the dialog
 * SD Maid should display a new status indicator that show whether SD Maid can connect to the Shizuku service
 
-[[[ https://github-production-user-asset-6210df.s3.amazonaws.com/1439229/247938743-980804ac-8893-4a61-97c5-43991604583b.png | width=100px]]](https://github-production-user-asset-6210df.s3.amazonaws.com/1439229/247938743-980804ac-8893-4a61-97c5-43991604583b.png)
-
 ### Shizuku: Troubleshooting
 
 You can check SD Maid's Shizuku status by going to `Settings > Setup` and viewing the Shizuku setup card. It should say `Shizuku link is ready`. If it says `Waiting for link with Shizuku` check that the Shizuku app itself is working, it might need to be set up again.
