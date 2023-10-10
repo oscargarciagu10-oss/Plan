@@ -36,8 +36,7 @@ For when things don't go as planned.
 
 #### `Android/data|obb` access on Android 12
 
-Granting access to `Android/data|obb` is not possible with newer versions of the system's `Files` app (`com.google.android.documentsui`).
-If the installed `Files` app targets Android 14 (API-level 34) or newer, then SD Maid will hide the SAF access request for these paths.
+Granting access to `Android/data|obb` is not possible with newer versions of the system's `Files` app (`com.google.android.documentsui`) on Android 12. If the installed `Files` app targets Android 14 (API-level 34) or newer, then SD Maid will hide the SAF access request for these paths (like on Android 13+).
 
 Google Play updates the `Files` app through the `Google Play system update` service. The original "Files" app (build for API-level 31, e.g. `aml_doc_310851020 (310851020)`) that came with Android 12 OS, allows SD Maid to open the SAF path selection window on `Android/Data` while the latest "Files" app (build for API-level 34 or later, e.g. `14-10492947 (340916000)`) prevents this.
 
