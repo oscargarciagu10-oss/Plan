@@ -34,7 +34,7 @@ Repeat this process until all paths are green.
 ### SAF: Troubleshooting
 For when things don't go as planned.
 
-#### SAF: `Android/data|obb` access on Android 11 and Android 12
+#### SAF: `Android/data|obb` access
 
 Granting access to `Android/data|obb` is not possible with newer versions of the system's `Files` app (`com.google.android.documentsui`) on Android 11 and Android 12. If the installed `Files` app targets Android 14 (API-level 34) or newer, then SD Maid will hide the SAF access request for these paths (like on Android 13+).
 
