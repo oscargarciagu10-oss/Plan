@@ -34,6 +34,27 @@ Repeat this process until all paths are green.
 ### Troubleshooting
 For when things don't go as planned.
 
+#### `Android/data` access on Android 12
+
+Granting access to `Android/data` is not possible with newer versions of the system's `Files` app (`com.google.android.documentsui`).
+If the installed `Files` app targets Android 14 (API-level 34) or newer, then SD Maid will hide the SAF access request for `Android/data`.
+
+Google Play updates the `Files` app through the `Google Play system update` service. The original "Files" app (build for API-level 31, e.g. `aml_doc_310851020 (310851020)`) that came with Android 12 OS, allows SD Maid to open the SAF path selection window on `Android/Data` while the latest "Files" app (build for API-level 34 or later, e.g. `14-10492947 (340916000)`) prevents this.
+
+**Workaround:**
+
+You can uninstall the update to the `Files` and then set up SD Maid. Updating the `Files` app again will not break already granted permissions.
+
+* Open device settings
+* Go to "Apps & notifications" or "Application Manager"
+* Find the `Files` system app
+* Tap on the three-dot menu, usually on the top right corner
+* Choose "Uninstall updates"
+
+or
+
+`adb uninstall com.google.android.documentsui`
+
 #### OPEN_DOCUMENT_TREE ActivityNotFoundException
 
 Granting access to paths via the Storage Access Framework requires an app that lets the user confirm the paths to which access will be granted. This app is the "Documents" app. It's a system app that is built into every Android device since Android 5.0  (`com.android.documentsui` or `com.google.android.documentsui`). If you get this error, then either someone deleted or disabled this app. In most cases someone ran an overzealous "de-bloating" tool that disabled it. You can re-enable it via ADB:
