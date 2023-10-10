@@ -31,10 +31,10 @@ Repeat this process until all paths are green.
 [[[ https://user-images.githubusercontent.com/1439229/229175726-901b8d7e-b133-4409-bb6d-bb68d13ff5c5.png | width=100px]]](https://user-images.githubusercontent.com/1439229/229175726-901b8d7e-b133-4409-bb6d-bb68d13ff5c5.png)
 [[[ https://user-images.githubusercontent.com/1439229/229175723-52993fe2-ce5a-469b-86db-b7a713465fa4.png | width=100px]]](https://user-images.githubusercontent.com/1439229/229175723-52993fe2-ce5a-469b-86db-b7a713465fa4.png)
 
-### Troubleshooting
+### SAF: Troubleshooting
 For when things don't go as planned.
 
-#### `Android/data|obb` access on Android 12
+#### SAF: `Android/data|obb` access on Android 12
 
 Granting access to `Android/data|obb` is not possible with newer versions of the system's `Files` app (`com.google.android.documentsui`) on Android 12. If the installed `Files` app targets Android 14 (API-level 34) or newer, then SD Maid will hide the SAF access request for these paths (like on Android 13+).
 
@@ -54,7 +54,7 @@ or
 
 `adb uninstall com.google.android.documentsui`
 
-#### OPEN_DOCUMENT_TREE ActivityNotFoundException
+#### SAF: OPEN_DOCUMENT_TREE ActivityNotFoundException
 
 Granting access to paths via the Storage Access Framework requires an app that lets the user confirm the paths to which access will be granted. This app is the "Documents" app. It's a system app that is built into every Android device since Android 5.0  (`com.android.documentsui` or `com.google.android.documentsui`). If you get this error, then either someone deleted or disabled this app. In most cases someone ran an overzealous "de-bloating" tool that disabled it. You can re-enable it via ADB:
 
@@ -64,7 +64,7 @@ or
 adb shell pm enable com.google.android.documentsui
 ```
 
-#### Empty window
+#### SAF: Empty window
 If the window used to grant access to paths is empty, then your external storage provider package (`com.android.externalstorage`) is maybe disabled (likely through an overzealous "de-bloating tool). You can re-enable it via ADB:
 
 ```
