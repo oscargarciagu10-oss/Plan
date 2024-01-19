@@ -27,6 +27,8 @@ https://github.com/d4rken-org/sdmaid-se/issues
 
 Include a [debug log](#debug-log) if you can reproduce the issue. 
 
+Hint: You can [long press the "Changelog" entry](https://github.com/d4rken-org/sdmaid-se/pull/940) in SD Maid's settings to copy the version to your clipboard.
+
 ## Debug log
 
 A debug log is a recording of SD Maid's action. You start the recording, reproduce the issue, then stop it and can share a zip file with a chronological account of what SD Maid did.
