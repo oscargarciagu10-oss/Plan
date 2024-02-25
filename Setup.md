@@ -90,6 +90,8 @@ The `QUERY_ALL_PACKAGES` permission is mandatory for:
 
 This permission exists since [Android 11](https://developer.android.com/training/package-visibility) and is normally granted by default. Since Android 14 some devices (e.g. [#1015](https://github.com/d4rken-org/sdmaid-se/issues/1015)) exist where the permission is not granted by default or can be revoked.
 
+[[[ https://github.com/d4rken-org/sdmaid-se/assets/1439229/509981f4-134b-4f10-8703-62c59adafdbb | width=100px]]](https://github.com/d4rken-org/sdmaid-se/assets/1439229/509981f4-134b-4f10-8703-62c59adafdbb)
+
 ## Accessibility Service
 The accessibility service allows SD Maid to interact with your device like a human, i.e. viewing the screen and pressing buttons. SD Maid can use it to automate tedious actions like pressing "Clear cache" on hundreds of apps. The accessibility service is a service that the app itself can not launch, it must be launched by the system, because this type of service grants an app additional access to your device.
 
