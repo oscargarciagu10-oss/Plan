@@ -77,6 +77,19 @@ Running the `Google Play system update` again will restore the update. You can a
 
 Without this permission SD Maid won't be able to post notifications. On some ROMs this may negatively affect reliability when executing in the background.
 
+## App inventory
+
+SD Maid requires the permission `QUERY_ALL_PACKAGES` to check which apps are installed on your device (i.e. ["visibility into the inventory of installed apps"](https://support.google.com/googleplay/android-developer/answer/10158779?hl=en)). Also see ["Usage Stats Permission"](https://github.com/d4rken-org/sdmaid-se/wiki/Setup#usage-statistics)
+
+The `QUERY_ALL_PACKAGES` permission is mandatory for:
+
+* [CorpseFinder](https://github.com/d4rken/sdmaid-se/wiki/CorpseFinder): To understand which files can be deleted, SD Maid needs to know if you have apps installed that might need them.
+* [AppCleaner](https://github.com/d4rken/sdmaid-se/wiki/AppCleaner): Determine caches for each app
+* [AppControl](https://github.com/d4rken-org/sdmaid-se/wiki/AppControl): Being able to list all installed apps
+* [StorageAnalyzer](https://github.com/d4rken-org/sdmaid-se/wiki/StorageAnalyzer): Attribute used storage to installed apps
+
+This permission exists since [Android 11](https://developer.android.com/training/package-visibility) and is normally granted by default. Since Android 14 some devices (e.g. [#1015](https://github.com/d4rken-org/sdmaid-se/issues/1015)) exist where the permission is not granted by default or can be revoked.
+
 ## Accessibility Service
 The accessibility service allows SD Maid to interact with your device like a human, i.e. viewing the screen and pressing buttons. SD Maid can use it to automate tedious actions like pressing "Clear cache" on hundreds of apps. The accessibility service is a service that the app itself can not launch, it must be launched by the system, because this type of service grants an app additional access to your device.
 
