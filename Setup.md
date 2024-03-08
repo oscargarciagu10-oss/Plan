@@ -141,6 +141,8 @@ To remove this permission from SD Maid again, use this command:
 adb shell pm revoke eu.darken.sdmse android.permission.WRITE_SECURE_SETTINGS
 ```
 
+If you are getting `Operation not allowed: java.lang.SecurityException`, [see here](https://stackoverflow.com/questions/52079343). Some devices restrict ADB permission. See if there is an extra setting (e.g. `Disable Permission Monitoring`) in the developer settings that needs to be toggled, after using the command, you can disable it again.
+
 #### ACS: AppOps Restrictions
 
 Android 13+ may apply additional restrictions to apps that have been side-loaded. So if SD Maid is not installed from a known (to Google) source like Google Play or other app stores, then you from may not be able to directly grant some permissions to SD Maid, e.g. start an accessibility service.
