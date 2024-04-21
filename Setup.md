@@ -107,7 +107,11 @@ The service may stop running and require you to enable it again in various circu
 Some ROMs (e.g. MIUI) are notorious for aggressively stopping everything that is not whitelisted by the device manufacturer.
 If you are constantly asked to re-enable the accessibility service then the system may be disabling it every time SD Maid is not in active use.
 
-Try to disable battery optimisations and on MIUI ROMs there is an extra setting called "Autostart" enable that for SD Maid.
+Try to disable battery optimisations and on MIUI ROMs there is an extra setting called "Autostart" enable that for SD Maid. For Xiaomi/POCO/Redmi devices:
+
+* Go to `Security>Manage applications>Auto start in background` and allow this for SD Maid.
+* Go to `Security>Increase speed>Lock apps` and select SD Maid.
+
 
 You can also consider granting additional permission that [allow SD Maid to restart the service automatically](#acs-automatic-service-restart).
 
