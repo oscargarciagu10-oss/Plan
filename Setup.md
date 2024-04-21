@@ -111,6 +111,8 @@ Try to disable battery optimisations and on MIUI ROMs there is an extra setting 
 
 You can also consider granting additional permission that [allow SD Maid to restart the service automatically](#acs-automatic-service-restart).
 
+[<img src="https://github.com/d4rken-org/sdmaid-se/assets/1439229/3cb6d064-20fd-4608-9812-839b60e2c793" width="100">](https://github.com/d4rken-org/sdmaid-se/assets/1439229/3cb6d064-20fd-4608-9812-839b60e2c793)
+
 #### ACS: Enable via ADB
 
 If your device doesn't have a way to enable accessibility services via screen (e.g. a TV device), it's possible to enable the service using ADB by running:
