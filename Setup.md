@@ -5,6 +5,8 @@ SD Maid adapts to what access is available. While all permissions are optional, 
 
 SD Maid will automatically try to complete some of the setup steps if [root](#root-access) or [Shizuku](#shizuku) is available.
 
+Some permissions overlap or are supersets of each other, e.g. you can give SD Maid access to both Root and Shizuku. SD Maid will always try to use the best possible access method for any action, and if that fails, retry with the second best access method and then third best etc. Granting SD Maid overlapping permissions improves reliability.
+
 ## Manage Storage
 
 The "manage storage" permission is a broadly scoped storage access permission.
@@ -175,6 +177,8 @@ Some additional background info [can be found here](https://blog.esper.io/androi
 
 With root access, SD Maid has full access to your device and can perform the most thorough scan possible. Usually this means that you unlocked your bootloader and set up Magisk.
 
+If SD Maid thinks that your device may be rooted, then SD Maid will ask for root access first. If root access is granted, SD Maid will use the root access to grant as many of the other permission as possible. Root access is the highest level of access you could give an app, the other permission are then only required for ease of use and performance, which is why they don't require extra consent during setup if SD Maid already has root.
+
 ## Shizuku
 
 Shizuku is a special app that you can install and set up that can be used to grant elevated access/permissions to apps. It is a modification you can make to your phone that other apps can take advantage of.
@@ -189,6 +193,8 @@ After you have set up Shizuku:
 * After giving consent, a `Grant access` dialog from Shizuku should show
 * Confirm the dialog
 * SD Maid should display a new status indicator that show whether SD Maid can connect to the Shizuku service
+
+Setting up Shizuku, if you already have granted SD Maid Root access doesn't enable additional features, but improves reliability. If actions fail with Root permission, then SD Maid will retry with Shizuku.
 
 ### Shizuku: Troubleshooting
 
