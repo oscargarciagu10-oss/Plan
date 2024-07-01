@@ -51,3 +51,11 @@ Regular SD Maid and SD Maid SE will have similar performance at the beginning, a
 ## What does the SE in SD Maid SE stand for?
 
 What does the `SD` in `SD Maid` stand for? 🤷
+
+## How can I upgrade SD Maid 2/SE without Google Play?
+
+In addition to the normal version of SD Maid 2/SE, there is a `FOSS` version available through GitHub and F-Droid, [see here](https://github.com/d4rken-org/sdmaid-se?tab=readme-ov-file#download).
+
+The FOSS version has no Google dependencies and can be upgraded through a voluntary donation. You can donate anything, from as little as you want :frowning: to as much as you can :heart_eyes:. This is currently not an enforced check and trusts you as you trust SD Maid with you data.
+
+There is currently no functional difference between the Google Play and the `FOSS` version, only some small visual differences.
