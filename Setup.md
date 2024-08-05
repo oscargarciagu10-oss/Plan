@@ -90,7 +90,7 @@ The `QUERY_ALL_PACKAGES` permission is mandatory for:
 * [AppControl](https://github.com/d4rken-org/sdmaid-se/wiki/AppControl): Being able to list all installed apps
 * [StorageAnalyzer](https://github.com/d4rken-org/sdmaid-se/wiki/StorageAnalyzer): Attribute used storage to installed apps
 
-This permission exists since [Android 11](https://developer.android.com/training/package-visibility) and is normally granted by default. Since Android 14 some devices (e.g. [#1015](https://github.com/d4rken-org/sdmaid-se/issues/1015)) exist where the permission is not granted by default or can be revoked.
+This permission exists since [Android 11](https://developer.android.com/training/package-visibility) and is normally granted by default. Since Android 14 some devices (e.g. [#1015](https://github.com/d4rken-org/sdmaid-se/issues/1015), [#1354](https://github.com/d4rken-org/sdmaid-se/issues/1354)) exist where the permission is not granted by default or can be revoked.
 
 [<img src="https://github.com/d4rken-org/sdmaid-se/assets/1439229/509981f4-134b-4f10-8703-62c59adafdbb" width="100">](https://github.com/d4rken-org/sdmaid-se/assets/1439229/509981f4-134b-4f10-8703-62c59adafdbb)
 
