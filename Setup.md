@@ -155,6 +155,13 @@ If you are getting `Operation not allowed: java.lang.SecurityException`, [see he
 
 Android 13+ may apply additional restrictions to apps that have been side-loaded. So if SD Maid is not installed from a known (to Google) source like Google Play or other app stores, then you from may not be able to directly grant some permissions to SD Maid, e.g. start an accessibility service.
 
+##### OxygenOS 15 - OnePlus
+
+OnePlus forgot to (or just didn't) include the `Allow restricted settings` action in app settings in OxygenOS 15. If you are not installing through Google Play then the installer needs to set the `INSTALL_ALL_WHITELIST_RESTRICTED_PERMISSIONS` flag. If you have Shizuku set up, then you can use the ["Install with Options" app](https://github.com/zacharee/InstallWithOptions).
+
+
+##### Other ROMs
+
 To lift these restrictions open SD Maids app settings screen in the system. Open the menu in the top right corner and select `Allow restricted settings`, afterwards you can go back to the list of accessibility services and enable SD Maid's service.
 
 **Note:**
