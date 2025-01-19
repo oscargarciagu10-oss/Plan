@@ -25,21 +25,118 @@ Each filter is responsible for a specific data area. By enabling a filter, the C
 
 ### Sdcard
 
+* Usually where the user places files
+* Public storage (built-in as well as removable), excluding specific sub-directories in `Android/data`.
+* Files here have no naming scheme.
+
+Examples:
+
+```bash
+/storage/emulated/0/SDMaid
+/storage/DEAD-BEEF/SDMaid
+/sdcard/SDMaid
+```
+
 ### Public media
+
+* Stores public app media, e.g. media received via WhatsApp. Folders are named after the packagenames of apps.
+* Sub directory of public storage with special meaning to the OS. 
+
+Examples:
+
+```bash
+/storage/emulated/0/Android/media/eu.darken.sdmse
+/storage/DEAD-BEEF/Android/media/eu.darken.sdmse
+/sdcard/Android/media/eu.darken.sdmse
+```
 
 ### Public app data
 
+* Extra files of apps.
+* Folders are named after the packagenames of apps.
+* Sub directory of public storage with special meaning to the OS.
+
+Examples:
+
+```bash
+/storage/emulated/0/Android/data/eu.darken.sdmse
+/storage/DEAD-BEEF/Android/data/eu.darken.sdmse
+/sdcard/Android/data/eu.darken.sdmse
+```
+
 ### OBB resources
+
+* Usually extra resource files for games.
+* Folders & files are named after the packagenames of apps.
+* Sub directory of public storage with special meaning to the OS.
+
+Examples:
+
+```bash
+/storage/emulated/0/Android/obb/eu.darken.sdmse
+/storage/DEAD-BEEF/Android/obb/eu.darken.sdmse
+/sdcard/Android/obb/eu.darken.sdmse
+```
 
 ### Private app data
 
+* Folders & files are named after the packagenames of apps.
+* Sub directory of public storage with special meaning to the OS.
+
+Examples:
+
+```bash
+/data/data/eu.darken.sdmse
+```
+
 ### Dalvik cache
+
+* Stores optimized versions of app code for faster execution.
+* Located in the system partition, often under specific architecture directories.
+* Files are named using the app's package name.
+
+Examples:
+
+```bash
+/data/dalvik-cache/arm64/data@app@eu.darken.sdmse@base.apk@classes.dex
+/data/dalvik-cache/arm/data@app@eu.darken.sdmse@base.apk@classes.dex
+```
 
 ### App libraries
 
+* Contains native libraries used by apps, such as `.so` files.
+* Typically located in the app's data directory under a `lib` folder.
+* Files are named as per the architecture and library requirements.
+
+Examples:
+
+```bash
+/data/app/eu.darken.sdmse-1/lib/arm64/libexample.so
+/data/app/eu.darken.sdmse-2/lib/arm/libexample.so
+```
+
 ### App sources
+
+* Refers to the APK files that serve as the source code for apps.
+* Stored in specific directories for system, user, or vendor apps.
+* Files are named after the app's package name and version.
+
+Examples:
+
+```bash
+/data/app/eu.darken.sdmse-1/base.apk
+/system/app/ExampleApp/ExampleApp.apk
+```
 
 ### Private app sources
 
-### Encrypted app resources
+* Similar to app sources but stored in protected directories for enhanced security.
+* Only accessible by the system or the respective app.
+* Files are named after the app's package name.
+
+Examples:
+
+```bash
+/data/app-private/eu.darken.sdmse/base.apk
+```
 
