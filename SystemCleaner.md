@@ -1,34 +1,18 @@
 # System Cleaner
 
-* A tool designed to find unnecessary files on the device.
-* Targets residual data from uninstalled apps, temporary files, and log files.
-* Filters determine which files are considered unnecessary.
-* Supports both predefined and user-configurable filters for customization.
+The SystemCleaner tool is basically a general purpose search engine. It will crawl all accessible storage and match found files and folders against a set of filters.
 
-Common Targets:
+In contrast to other tools like the CorpseFinder or the AppCleaner, it doesn't know about installed apps. It purely works on file paths and attributes. This is why only path and segment exclusions can be applied to the SystemCleaner.
 
-* **Cache files**: Temporary data used by apps, often safe to delete.
-* **Empty folders**: Leftovers from uninstalled apps or processes.
-* **Log files**: Files created for debugging purposes that are no longer needed.
-
-Examples
-
-```bash
-/storage/emulated/0/Android/data/eu.darken.sdmse/cache/tempfile.tmp
-/data/logs/system_debug.log
-/storage/emulated/0/Android/data/eu.darken.sdmse/files/emptyfolder/
-```
+Any found file is passed through the enabled filters, and will be attributed to the first filter that is matched.
 
 ## General filters
 
-* **Description**: SD Maid 2/SE includes a set of predefined filters to identify common types of residual files.
-* **Purpose**: These filters are optimized for typical scenarios, requiring minimal user input.
-* **Examples**: Filters for detecting cache files, temporary files, and empty folders.
+A predefined set of filters for various purposes.
 
 ## Custom filter
 
-* **Flexibility**: Users can create custom filters to target specific files or directories.
-* **Configuration**: Custom filters can specify file names, extensions, or paths using patterns.
-* **Examples**:
-  * Remove files with specific extensions, e.g., `.bak`, `.old`.
-  * Target specific app data directories for cleanup.
+In addition to general filters that are provided by the app, you can create custom filters with your own criteria. Custom filters can be created from Settings>SystemCleaner>Filter-Manager.
+
+Note: For good performance only define as much criteria as necessary. Too many criteria, especially regex based criteria, will slow down the search as all files will be passed through the filter.
+
