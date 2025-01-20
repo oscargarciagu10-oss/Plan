@@ -6,13 +6,18 @@ In contrast to other tools like the CorpseFinder or the AppCleaner, it doesn't k
 
 Any found file is passed through the enabled filters, and will be attributed to the first filter that is matched.
 
-## General filters
+## Settings
 
-A predefined set of filters for various purposes.
-
-## Custom filter
+### Custom filters
 
 In addition to general filters that are provided by the app, you can create custom filters with your own criteria. Custom filters can be created from Settings>SystemCleaner>Filter-Manager.
 
 Note: For good performance only define as much criteria as necessary. Too many criteria, especially regex based criteria, will slow down the search as all files will be passed through the filter.
+
+### General filters
+
+A predefined set of filters for various purposes.
+
+### Specific filters
+
 
