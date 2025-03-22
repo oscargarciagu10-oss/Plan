@@ -48,6 +48,11 @@ SD Maid SE focuses on regular SD Maid's most popular features to keep the worklo
 No. It will still receive security patches and some bug fixes, but no new features and no updates that improve compatibility with new Android versions.
 Regular SD Maid and SD Maid SE will have similar performance at the beginning, and as time passes and new Android versions are released, SD Maid SE will overtake regular SD Maid with better performance, compatibility and features.
 
+## 2 or SE?
+
+`SD Maid 2/SE`, `SD Maid 2` and `SD Maid SE` is fine. Internally and officially the app is called `SD Maid SE`.
+I renamed the old app to `SD Maid 1` and the new app `SD Maid 2/SE` to reduce confusion and emphasize succession.
+
 ## What does the SE in SD Maid SE stand for?
 
 What does the `SD` in `SD Maid` stand for? 🤷
@@ -59,3 +64,10 @@ In addition to the normal version of SD Maid 2/SE, there is a `FOSS` version ava
 The FOSS version has no Google dependencies and can be upgraded through a voluntary donation. You can donate anything, from as little as you want :frowning: to as much as you can :heart_eyes:. This is currently not an enforced check and trusts you as you trust SD Maid with you data.
 
 There is currently no functional difference between the Google Play and the `FOSS` version, only some small visual differences.
+
+## Should I use SD Maid 1 or 2?
+
+* If your device runs on Android 7 (API 25) or older: Keep using SD Maid 1. 
+* If your device runs at least Android 8 (API 26): You could use SD Maid 2/SE.
+* If your device runs on Android 12 (API 32) or newer: Consider switching to SD Maid 2/SE.
+* If your device runs on Android 14 (API 34): You should use SD Maid 2/SE.
