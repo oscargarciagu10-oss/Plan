@@ -2,7 +2,7 @@
 
 ## Can I migrate from SD Maid to SD Maid SE?
 
-It's two separate apps. Some migration options, e.g. exclusions and custom filters, will be added later on.
+It's two separate apps. You can import exclusions and custom filters from SD Maid 1.
 
 ## Transfer pro status from SD Maid 1
 
