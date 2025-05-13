@@ -40,3 +40,32 @@ Common filters target various file types across all apps.
 
 Specific filters target specific apps, e.g. WhatsApp or Telegram.
 
+## Troubleshooting
+### `com.miui.securitycenter` missing `GET_USAGE_STATS`
+
+MIUI and HyperOS use an extra app called "Security" or "Security Center" (packagename: `com.miui.securitycenter`) to show the system details for an app. The normal flow of actions, to clear an apps cache is: Click `Clear data`, Select `Clear cache`, Confirm action.
+
+If the 'Clear data' button is greyed out for all apps, and can't be clicked, then the "Security Center" app is missing the permission `GET_USAGE_STATS`. Normally this should be granted by default. It's unclear how this happens, but the solution is to re-grant that permission.
+
+Go to: `System Settings` > `Security and privacy` > `More security and privacy` > `Special permissions` > `Usage access` > Find the `Security` app > Grant the permission
+
+Alternatively, if you have ADB access or greater, run the command `pm grant com.miui.securitycenter android.permission.PACKAGE_USAGE_STATS`
+
+<a href="https://github.com/user-attachments/assets/df7637fa-3fb5-4efe-883e-16eea11be3e2">
+  <img src="https://github.com/user-attachments/assets/df7637fa-3fb5-4efe-883e-16eea11be3e2" width="100px">
+</a>
+<a href="https://github.com/user-attachments/assets/fdbdd01a-6398-4719-a0ea-a444d53e0cc8">
+  <img src="https://github.com/user-attachments/assets/fdbdd01a-6398-4719-a0ea-a444d53e0cc8" width="100px">
+</a>
+<a href="https://github.com/user-attachments/assets/fe04895c-ba35-4a2a-9612-92818cd7e53a">
+  <img src="https://github.com/user-attachments/assets/fe04895c-ba35-4a2a-9612-92818cd7e53a" width="100px">
+</a>
+<a href="https://github.com/user-attachments/assets/4d5cbb0f-110b-4344-b363-31856f57106e">
+  <img src="https://github.com/user-attachments/assets/4d5cbb0f-110b-4344-b363-31856f57106e" width="100px">
+</a>
+<a href="https://github.com/user-attachments/assets/62c4b3fe-ceca-4dc6-9727-a99f580c5aea">
+  <img src="https://github.com/user-attachments/assets/62c4b3fe-ceca-4dc6-9727-a99f580c5aea" width="100px">
+</a>
+<a href="https://github.com/user-attachments/assets/86b0625e-275d-4140-a392-52693bf2f187">
+  <img src="https://github.com/user-attachments/assets/86b0625e-275d-4140-a392-52693bf2f187" width="100px">
+</a>
