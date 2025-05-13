@@ -41,7 +41,8 @@ Common filters target various file types across all apps.
 Specific filters target specific apps, e.g. WhatsApp or Telegram.
 
 ## Troubleshooting
-### `com.miui.securitycenter` missing `GET_USAGE_STATS`
+### `com.miui.securitycenter`
+#### Missing `GET_USAGE_STATS` permission
 
 MIUI and HyperOS use an extra app called "Security" or "Security Center" (packagename: `com.miui.securitycenter`) to show the system details for an app. The normal flow of actions, to clear an apps cache is: Click `Clear data`, Select `Clear cache`, Confirm action.
 
